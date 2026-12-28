@@ -11,3 +11,6 @@ __pycache__/
 # Credentials and licenses
 .env
 *.key
+
+# Personal learning exercises
+oop_practice.py
